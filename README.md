@@ -128,7 +128,7 @@ Need a new website, a fix for an existing system, or a custom tool for your busi
 <div align="center">
 
 <a href="https://renzsayaman.online"><img src="https://img.shields.io/badge/renzsayaman.online-6f42c1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="renzsayaman.online" /></a>
-<a href="mailto:renzsayaman100@gmail.com"><img src="https://img.shields.io/badge/renzsayaman100@gmail.com-0e75b6?style=for-the-badge&logo=gmail&logoColor=white" alt="renzsayaman100@gmail.com" /></a>
+<a href="mailto:renzsayaman.dev@gmail.com"><img src="https://img.shields.io/badge/renzsayaman.dev@gmail.com-0e75b6?style=for-the-badge&logo=gmail&logoColor=white" alt="renzsayaman.dev@gmail.com" /></a>
 
 <br /><br />
 
