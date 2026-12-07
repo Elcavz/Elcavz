@@ -8,7 +8,8 @@
 
 <a href="https://renzsayaman.online"><img src="https://img.shields.io/badge/Portfolio-renzsayaman.online-6f42c1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="My portfolio: renzsayaman.online" /></a>
 <a href="https://elcavzflixter.site"><img src="https://img.shields.io/badge/Live_Project-Elcavz_Flixter-fe428e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live project: Elcavz Flixter" /></a>
-<a href="https://play.google.com/store/apps/details?id=com.elcavz.elcavzflixter"><img src="https://img.shields.io/badge/Google_Play-Get_the_App-0e75b6?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get the app on Google Play" /></a>
+<a href="https://www.gambit-arena.website"><img src="https://img.shields.io/badge/Live_Game-Gambit_Arena-f38020?style=for-the-badge&logo=googleplay&logoColor=white" alt="Live game: Gambit Arena" /></a>
+<a href="https://play.google.com/store/apps/details?id=com.elcavz.elcavzflixter"><img src="https://img.shields.io/badge/Google_Play-Elcavz_Flixter_App-0e75b6?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get the Elcavz Flixter app on Google Play" /></a>
 <a href="mailto:renzsayaman100@gmail.com"><img src="https://img.shields.io/badge/Hire_Me-Email-2c3e50?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
 
 <br />
@@ -33,9 +34,29 @@ I'm a full-stack developer focused on helping business owners get online and sta
 
 <br />
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
 <table>
+  <tr>
+    <td width="96" align="center">
+      <a href="https://www.gambit-arena.website"><img src="https://www.gambit-arena.website/assets/img/icon-192.png" width="72" alt="Gambit Arena logo" /></a>
+    </td>
+    <td>
+      <h3><a href="https://www.gambit-arena.website">Gambit Arena</a></h3>
+      An online 3D chess game for Android, live on Google Play. Includes ranked Bullet, Blitz, and Rapid matches,
+      a Daily Arena tournament, global and country leaderboards, puzzles, lessons, computer rivals, and match replays.
+      <br /><br />
+      <a href="https://play.google.com/store/apps/details?id=com.elcavz.gambitarena"><img src="https://img.shields.io/badge/Google_Play-Get_Gambit_Arena-0e75b6?style=flat-square&logo=googleplay&logoColor=white" alt="Get Gambit Arena on Google Play" /></a>
+      <a href="https://www.gambit-arena.website"><img src="https://img.shields.io/badge/Website-gambit--arena.website-fe428e?style=flat-square&logo=googlechrome&logoColor=white" alt="Gambit Arena website" /></a>
+      <br />
+      <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity" />
+      <img src="https://img.shields.io/badge/C%23-512bd4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+      <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSockets" />
+      <img src="https://img.shields.io/badge/Cloudflare_Workers-f38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Workers" />
+      <img src="https://img.shields.io/badge/Google_Play_Billing-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play Billing" />
+    </td>
+  </tr>
   <tr>
     <td width="96" align="center">
       <a href="https://elcavzflixter.site"><img src="https://elcavzflixter.site/logo.png" width="72" alt="Elcavz Flixter logo" /></a>
@@ -69,8 +90,8 @@ I'm a full-stack developer focused on helping business owners get online and sta
     <td><img src="https://skillicons.dev/icons?i=nodejs,express,laravel,php,python,mysql,prisma&perline=9" alt="Node.js, Express, Laravel, PHP, Python, MySQL, Prisma" /></td>
   </tr>
   <tr>
-    <td align="center"><b>Mobile</b></td>
-    <td><img src="https://skillicons.dev/icons?i=kotlin,androidstudio&perline=9" alt="Kotlin, Android Studio" /></td>
+    <td align="center"><b>Mobile &amp; Games</b></td>
+    <td><img src="https://skillicons.dev/icons?i=kotlin,androidstudio,unity,cs&perline=9" alt="Kotlin, Android Studio, Unity, C#" /></td>
   </tr>
   <tr>
     <td align="center"><b>Platforms &amp; Tools</b></td>
